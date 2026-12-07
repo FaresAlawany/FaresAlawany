@@ -1,6 +1,6 @@
 # Hi 👋, I'm Fares Mohamed
 
-### Data Analyst | Computer Science Student
+### AI Student | Aspiring Data Analyst
 
 Turning raw data into meaningful insights through analysis, visualization, and storytelling.
 
@@ -10,13 +10,10 @@ Turning raw data into meaningful insights through analysis, visualization, and s
 
 ## 👨‍💻 About Me
 
-- 🎓 Third-year Computer Science student at South Valley University.
-- 📊 Interested in Data Analysis and Business Intelligence.
-- 🔍 Enjoy exploring datasets, identifying patterns, and discovering insights.
-- 💡 Building practical projects using real-world datasets.
-- 🎯 Working toward becoming a professional Data Analyst.
-
----
+- 🎓 AI Student at South Valley University.
+- 📊 Focused on Data Analysis and Business Intelligence.
+- 🐍 Working with Python, SQL, Excel, and Power BI.
+- 🔍 Interested in extracting insights and solving real-world problems through data.
 
 ## 🛠️ Technical Skills
 
