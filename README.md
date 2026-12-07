@@ -70,13 +70,6 @@ Analysis of Premier League player performance, historical statistics, team compa
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FaresAlawany&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FaresAlawany&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 🤝 Connect With Me
 
