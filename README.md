@@ -4,7 +4,7 @@
 
 Turning raw data into meaningful insights through analysis, visualization, and data storytelling.
 
-LinkedIn • Email • GitHub • [WhatsApp](https://wa.me/201031246042)
+[LinkedIn](https://www.linkedin.com/in/faresalawany/) • [Email](mailto:fareselawany@gmail.com) • [GitHub](https://github.com/FaresAlawany) • [WhatsApp](https://wa.me/201031246042)
 
 ## 👨‍💻 About Me
 
@@ -74,9 +74,9 @@ Analysis of Premier League player performance, historical statistics, team compa
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** Fares Mohamed
-- **GitHub:** @FaresAlawany
-- **Email:** fareselawany@gmail.com
+- **LinkedIn:** [Fares Mohamed](https://www.linkedin.com/in/faresalawany/)
+- **GitHub:** [@FaresAlawany](https://github.com/FaresAlawany)
+- **Email:** [fareselawany@gmail.com](mailto:fareselawany@gmail.com)
 - **WhatsApp:** [01031246042](https://wa.me/201031246042)
 
 Always learning, analyzing, and building.
