@@ -4,7 +4,7 @@
 
 Turning raw data into meaningful insights through analysis, visualization, and data storytelling.
 
-LinkedIn • Email • GitHub • WhatsApp
+LinkedIn • Email • GitHub • [WhatsApp](https://wa.me/201031246042)
 
 ## 👨‍💻 About Me
 
@@ -31,7 +31,7 @@ An interactive Power BI platform analyzing the U.S. petroleum supply chain, cove
 
 **Tools:** Power BI, DAX, Power Query, Data Modeling
 
-Explore Project →
+[Explore Project →](https://github.com/FaresAlawany/PETROFLOW)
 
 ### 02. Egypt Road Accidents Analysis
 
@@ -39,7 +39,7 @@ Analysis of Egyptian road traffic accidents (2022–2025), exploring accident tr
 
 **Tools:** Python, SQL, Excel, Power Query, Power BI
 
-Explore Project →
+[Explore Project →](https://github.com/FaresAlawany/Egypt-Road-Accidents-Analysis)
 
 ### 03. Retail Sales Analysis
 
@@ -47,7 +47,7 @@ Retail sales analysis exploring sales performance, customer behavior, product tr
 
 **Tools:** Excel, Power Query, Power BI, Python
 
-Explore Project →
+[Explore Project →](https://github.com/FaresAlawany/Retail-Sales-Analysis)
 
 ### 04. Airline Operations Analytics
 
@@ -55,7 +55,7 @@ Analysis of U.S. domestic airline operations, including flight performance, dela
 
 **Tools:** Python, Pandas, Power Query, Power BI
 
-Explore Project →
+[Explore Project →](https://github.com/FaresAlawany/Airline-Operations-Analytics)
 
 ### 05. Premier League Football Analytics
 
@@ -63,7 +63,7 @@ Analysis of Premier League player performance, historical statistics, team compa
 
 **Tools:** Power BI, Excel
 
-Explore Project →
+[Explore Project →](https://github.com/FaresAlawany/Premier-League-Football-Analytics)
 
 ## 📚 Currently Learning
 
